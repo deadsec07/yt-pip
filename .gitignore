@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Node & builds (in case you add tooling later)
+node_modules/
+dist/
+build/
+*.log
+
+# Packaging
+*.zip
+*.crx
+
+# Misc
+coverage/
+
+#chrome store related marketing stuff
+chrome_store
