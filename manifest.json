@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "yt-pip",
-  "version": "1.1.0",
-  "description": "Toggle Picture-in-Picture for YouTube via toolbar icon or in-player button.",
+  "name": "PiP for YouTube™ — Floating Mini Player",
+  "version": "1.1.1",
+  "description": "One-click Picture-in-Picture for YouTube & Shorts. Toggle from the toolbar or in-player button. Private, fast, no bloat.",
   "permissions": ["activeTab", "scripting"],
   "background": { "service_worker": "background.js" },
   "action": {
