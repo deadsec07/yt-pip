@@ -1,10 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "PiP for YouTube™ — Floating Mini Player",
+  "name": "PiP for YouTube\u2122 \u2014 Floating Mini Player",
   "version": "1.1.1",
   "description": "One-click Picture-in-Picture for YouTube & Shorts. Toggle from the toolbar or in-player button. Private, fast, no bloat.",
-  "permissions": ["activeTab", "scripting"],
-  "background": { "service_worker": "background.js" },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_title": "Toggle PiP (yt-pip)",
     "default_icon": {
@@ -22,10 +27,19 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
-      "js": ["content.js"],
-      "css": ["content.css"],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "author": "A A Hasnat / HNE Technologies",
+  "homepage_url": "https://hnetechnologies.com/"
 }

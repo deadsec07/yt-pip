@@ -1,18 +1,14 @@
-# yt-pip — YouTube Picture-in-Picture (MV3)
+# yt-pip — YouTube Picture-in-Picture
 
-Dead-simple Chrome extension to toggle Picture-in-Picture on YouTube.
-Works two ways:
-1) **Toolbar icon** — click to enter/exit PiP on the current page’s primary video.
-2) **In-player button** — a small button appears at the top-right of the YouTube player.
+yt-pip is a lightweight Picture-in-Picture extension by A A Hasnat and HNE Technologies for YouTube and Shorts. It offers a simple toolbar and in-player toggle without analytics, tracking, or bloated permissions.
 
-No analytics, no tracking, least-privileged permissions.
-
----
+Links:
+- GitHub: https://github.com/deadsec07/yt-pip
+- Main site: https://hnetechnologies.com/
+- Creator profile: https://deadsec07.github.io/
 
 ## Features
-- One-click PiP toggle (enter/exit).
-- Supports YouTube **watch** and **shorts** pages.
-- SPA-aware (handles YouTube’s dynamic navigation).
-- Minimal permissions: `activeTab`, `scripting` only.
-
-## Files
+- One-click PiP toggle
+- Supports YouTube watch pages and Shorts
+- SPA-aware behavior for YouTube navigation
+- Minimal `activeTab` and `scripting` permissions
